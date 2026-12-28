@@ -1,8 +1,8 @@
-# predict_2D_LDS
-Predict class and parameters of 2-dimensional discrete linear dynamical systems from synthetic simulations with lightweight set transformers. See the [original](https://proceedings.mlr.press/v97/lee19d.html) and [adapted](https://proceedings.mlr.press/v97/lee19d.html) work.
+## Set transformers for meta-learning
+Lightweight set transformer to predict the class and parameters of 2-dimensional discrete linear dynamical systems from synthetic simulations. See the [original](https://proceedings.mlr.press/v97/lee19d.html) and [adapted](https://proceedings.mlr.press/v97/lee19d.html) work of set transformers.
 
 - Input space of set transformer handles time series of different lengths as well as various numbers of neurons.
-- Invariant to the order of neuronal observations.
+- Invariant to the order of neurons.
 - Backbone predicts class, multiple output heads predict class parameters.
 
 Neuronal observations are generated as
@@ -23,3 +23,9 @@ $$
 \qquad
 \mathbf{A} \in \mathbb{R}^{D \times D}.
 $$
+
+4 (biologically plausible, i.e. non-diverging) 2-dimensional linear dynamical systems are the generators for neuronal observations:
+- shear (eigenvalue $\lambda = 1$ with multiplicity 2, non-diagonalizable state matrix $\mathbf{A}$.
+- decay to the origin
+- spiral to the origin
+- marginally stable circle
