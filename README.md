@@ -13,15 +13,16 @@ $$
 
 where
 $\mathbf{Y} \in \mathbb{R}^{N \times T}$,
-$\mathbf{C} \in \mathbb{R}^{N \times D}$,
-and $\mathbf{X} \in \mathbb{R}^{D \times T}$.
+$\mathbf{C} \in \mathbb{R}^{N \times L}$,
+and $\mathbf{X} \in \mathbb{R}^{L \times T}$. <br>
+$N$: amount of neurons. $T$: time. $L=2$: dimensionality of latent dynamical system.
 
-The latent state $\mathbf{X}$ follows the linear dynamical system
+The latent state $\mathbf{X}$ follows the 2-dim ($L=2$) linear dynamical system:
 
 $$
 \mathbf{x}_{t+1} = \mathbf{A}\mathbf{x}_t,
 \qquad
-\mathbf{A} \in \mathbb{R}^{D \times D}.
+\mathbf{A} \in \mathbb{R}^{L \times L}.
 $$
 
 4 (biologically plausible, i.e. non-diverging) 2-dimensional linear dynamical systems are the generators for neuronal observations:
