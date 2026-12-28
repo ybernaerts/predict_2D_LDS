@@ -1,5 +1,5 @@
 # predict_2D_LDS
-Predict class and parameters of 2-dimensional discrete linear dynamical systems from synthetic simulations with set transformers.
+Predict class and parameters of 2-dimensional discrete linear dynamical systems from synthetic simulations with lightweight set transformers. See the (original)[https://proceedings.mlr.press/v97/lee19d.html] and (adapted)[https://proceedings.mlr.press/v97/lee19d.html] work.
 
 - Input space of set transformer handles time series of different lengths as well as various numbers of neurons.
 - Invariant to the order of neuronal observations.
