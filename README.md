@@ -25,7 +25,7 @@ $$
 $$
 
 4 (biologically plausible, i.e. non-diverging) 2-dimensional linear dynamical systems are the generators for neuronal observations:
-- shear (eigenvalue $\lambda = 1$ with multiplicity 2, non-diagonalizable state matrix $\mathbf{A}$.
-- decay to the origin
-- spiral to the origin
+- shear (eigenvalue $\lambda = 1$ with multiplicity 2, non-diagonalizable state matrix $\mathbf{A}$)
+- decay to the origin (real eigenvalues $\in \[0,1\]$)
+- spiral to the origin (complex eigenvalues $r\exp(\pmi\theta)$, $r<1$)
 - marginally stable circle
