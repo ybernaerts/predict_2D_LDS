@@ -1,10 +1,10 @@
 ## Set transformers for meta-learning
 ### Intro
-Lightweight set transformer to predict the class and parameters of 2-dimensional discrete linear dynamical systems from synthetic simulations. See the [original](https://proceedings.mlr.press/v97/lee19d.html) and [adapted](https://proceedings.mlr.press/v97/lee19d.html](https://proceedings.mlr.press/v162/zhang22ac.html) work of set transformers.
+Lightweight set transformer to predict the class and parameters of 2-dimensional discrete linear dynamical systems from synthetic simulations. See the [original](https://proceedings.mlr.press/v97/lee19d.html) and [adapted](https://proceedings.mlr.press/v162/zhang22ac.html) work of set transformers.
 
 - Input space of set transformer handles time series of different lengths as well as various numbers of neurons.
 - Invariant to the order of neurons.
-- Backbone predicts class, multiple output heads predict class parameters.
+- Backbone predicts class, multiple output heads predict class parameters and loading matrix.
 
 ### Dynamical system and generation of observations
 In its simplest form (for observation and state noise, see below), neuronal observations are generated as
