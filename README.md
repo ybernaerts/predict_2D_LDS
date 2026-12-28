@@ -2,4 +2,4 @@
 Predict class and parameters of 2-dimensional discrete linear dynamical systems from synthetic simulations with set transformers.
 <br>
 - Input space of set transformer handles time series of different length as well as various amounts of neurons.
-- Invariant to order of (neuronal) observarions, $\mathbf{Y} = \mathbf{C}\mathbf{X}$, with  $ \mathbf{Y} \in R$
+- Invariant to order of (neuronal) observarions, $\mathbf{Y} = \mathbf{C}\mathbf{X}$, with  $\mathbf{Y} \in \mathbb{R}^{N \times T}$
